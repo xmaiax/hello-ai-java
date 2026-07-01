@@ -1,0 +1,15 @@
+             _
+       \`*-.
+        )  _`-.         ${info.app.description}
+       .  : `. .        Version: ${info.app.version}
+       : _   '  \       Profile: ${spring.profiles.active}
+       ; *` _.   `*-._  ${project.url}
+       `-.-'          `-.
+         ;       `       `.    JDK ${jdk.version}
+         :.       .        \   Spring Boot ${spring-boot.version}
+         . \  .   :   .-'   .  Jlama ${jlama.version} [${jlama-native.operating-system}]
+         '  `+.;  ;  '      :
+         :  '  |    ;       ;-.
+         ; '   : :`-:     _.`* ;
+    .*' /  .*' ; .*`- +'  `*'
+      `*-*   `*-*  `*-*'
